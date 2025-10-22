@@ -1,0 +1,10 @@
+../Core/Src/st7789.c:26:6:HAL_SPI_TxCpltCallback	16	static
+../Core/Src/st7789.c:31:6:ST7789Reset	8	static
+../Core/Src/st7789.c:39:6:ST7789Init	168	static
+../Core/Src/st7789.c:91:13:SetWindow	32	static
+../Core/Src/st7789.c:137:6:ST7789Pixel	24	static
+../Core/Src/st7789.c:150:6:ST7789DrawColourBitmap	32	static
+../Core/Src/st7789.c:161:6:ST7789DrawMonoBitmap	176	static
+../Core/Src/st7789.c:214:6:ST7789FilledRectangle	168	static
+../Core/Src/st7789.c:243:13:WriteDataDMA	16	static
+../Core/Src/st7789.c:249:13:WaitForDMAWriteComplete	4	static
